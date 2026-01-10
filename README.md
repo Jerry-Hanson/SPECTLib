@@ -26,6 +26,15 @@ Move to the the directory of this lib, and then compile and install
 python setup.py install
 ```
 
+## TODOs
+- [ ] Add API doc.
+
+- [ ] Add PSF modeling.
+
+- [ ] Opitmize kernel function, improve runtime efficiency.  
+
+---
+
 [1] B. De Man and S. Basu, “Distance-driven projection and backprojection,”
 in IEEE Nucl. Sci. Symp. Conf. Record, vol. 3, 2002, pp. 1477–80.
 
