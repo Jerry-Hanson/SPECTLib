@@ -1,0 +1,21 @@
+myctlib:
+  Batch 128: 2.066902s
+  Batch 256: 4.121073s
+  Batch 512: 8.282730s
+  Batch 1024: 16.810832s
+  Batch 2048: 33.816594s
+
+ctlib:
+  Batch 128: 2.068351s
+  Batch 256: 4.342398s
+  Batch 512: 8.645702s
+  Batch 1024: 17.344428s
+  Batch 2048: 34.859432s
+
+torchradon:
+  Batch 128: 0.033771s
+  Batch 256: 0.068025s
+  Batch 512: 0.137241s
+  Batch 1024: 0.293883s
+  Batch 2048: 0.580678s
+
