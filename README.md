@@ -10,11 +10,11 @@ The following is the step-by-step instruction to install this lib using conda
 
 Create Conda environment
 ```
-conda create -n ctlib
+conda create -n spectlib
 ```
 Enter the enviroment and install pytorch
 ```
-conda activate ctlib
+conda activate spectlib
 conda install pytorch torchvision torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia
 ```
 Notice: Usually the cudatoolkit installed from nvidia channel will provide the complier. But if you install the previous pytorch version using earlier cudatoolkit which is not from nvidia channel, the cudatoolkit may not include the complier. The later installation will report the error that can't find nvcc. If so, you need install the lib of cudatoolkit-dev as follows:
